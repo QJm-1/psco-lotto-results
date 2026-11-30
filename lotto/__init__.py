@@ -1,0 +1,1 @@
+"""Collect PCSO lotto results."""
